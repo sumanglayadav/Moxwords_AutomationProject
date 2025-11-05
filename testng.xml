@@ -1,0 +1,17 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="SeleniumSuite">
+
+  <!-- <listeners>
+        <listener class-name="reports.TestListener"/>
+    </listeners>
+    -->
+    
+
+    <test name="RegressionTests">
+        <classes>
+            <class name="tests.LoginTest"/>
+            <class name="tests.UserInformationTest"></class>
+            
+        </classes>
+    </test>
+</suite>

@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="illegal_state_exception">IllegalStateException</string>
+        <string name="your_order_summary">Your Order Summary (%s Item)</string>
+        <string name="cart_items">Cart Items (%s)</string>
+        <string name="quotation_items">Quotation Items (%s)</string>
+        <string name="items_in_cart">%s items in cart</string>
+        <string name="items_in_quotation">%s items in quotation</string>
+        <string name="total_saving_on_this_order">Total saving of \u20B9 %s on this order</string>
+        <string name="rupee_symbol_doubletype">\u20B9 %s</string>
+        <string name="karza_otp_subtext">Please set up your Credit Limit by entering the OTP sent to your mobile</string>
+        <string name="karza_consent">I hereby declare that the information given in this application is true and correct to the best of my knowledge.</string>
+        <string name="karza_loading_string">Please wait while we are Processing your request.</string>
+        <string name="bills">Bills</string>
+        <string name="bottom_tab_store">Store</string>
+        <string name="profile_support_faq">FAQs</string>
+        <string name="faqs">FAQs</string>
+        <string name="lpg">LPG</string>
+        <string name="cable_tv">Cable TV</string>
+        <string name="profile_biometric_touch_id">Touch ID</string>
+        <string name="touch_id_text1">Touch ID enables biometric access to Dhani App.</string>
+        <string name="for_loans_amount_bottom_description">Earn Dhani Cash daily by playing games, recharging your mobile or DTH Connection to just logging in daily</string>
+        <string name="dth">DTH</string>
+        <string name="select_your_dth">Select Your DTH Operator</string>
+        <string name="dth_recharge">DTH Recharge</string>
+        <string name="dth_operator">DTH Operator</string>
+        <string name="generating_otp">Generating OTP. Please wait&#8230;</string>
+        <string name="resending_the_otp">Resending the otp. Please wait&#8230;</string>
+        <string name="reading_otp">Reading OTP</string>
+        <string name="login_with_otp">Log in with OTP</string>
+        <string name="resend_otp">Resend OTP</string>
+        <string name="we_have_sent_you_an_otp">Log in with OTP</string>
+        <string name="enter_otp">Enter OTP</string>
+        <string name="enter_valid_otp">Enter a valid OTP</string>
+        <string name="otp_authentication">OTP Authentication</string>
+        <string name="transaction_text1">We will NEVER ask to reveal your PIN, OTP</string>
+</resources>

@@ -1,0 +1,10 @@
+<xliff version="1.2">
+  <file source-language="en" target-language="de" original="example">
+    <body>
+      <trans-unit id="1" datatype="plaintext">
+        <source>Hello, world! 1. It is an honour to address this esteemed gathering representing the key pillars of the NBFC ecosystem —CEOs entrusted with driving business responsibly, Chairpersons of Audit Committees overseeing assurance, Statutory Auditors who ensure transparency and integrity, along with regulators and supervisors committed to maintaining financial stability and fostering a sound regulatory environment. The theme of our engagement today — “Shared Vision, Shared Responsibility – Strengthening the NBFCs” — could not be more timely or relevant.</source>
+        <target state="translated">Hallo, Welt!</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    
+    <string name="pharmacy_caps">STORE &amp; PHARMACY</string>
+    <string name="on_all_your_transaction">On all Transactions</string>
+    <string name="zero_percent_interest">0% Interest</string>
+    <string name="twenty_five_percent_discount">35% Discount</string>
+    <string name="please_select_from_below">Please choose from the below</string>
+    
+    <string name="freebie_banner_text">You\'re eligible for a <b>FREE</b> Immunity Booster Vitamin Kit worth Rs.%1$.0f. Place order to claim it.</string>
+    <string name="freebie_banner_text_default">Shop for Rs.%1$.0f and above to claim a <b>FREE</b> Immunity Booster Vitamin Kit worth Rs.%2$.0f.</string>
+    <string name="bank_statement_should_be_of_last_3_months_your_name_address_amp_bank_etails_should_be_clearly_visible"><![CDATA[Bank Statement should be of last 3 Months, your Name, Address & Bank details should be clearly visible]]></string>
+    
+    
+    <string name="stocks">STOCKS</string>
+      <string name="zero_brokerage">Zero Brokerage</string>
+      <string name="on_cash_and_f_amp_o_trading">On Cash and F&amp;O Trading</string>
+      <string name="manage_expenses">Manage Expenses</string>
+      <string name="corporate_invite_only">Corporate Invite Only</string>
+      <string name="dhani_corporate_support_description">Dhani Corporate Program is for employees of a corporate who is enrolled with Dhani. To know more please contact</string>
+      <string name="monday_to_saturday_8am_to_8pm">Monday to Saturday,\n8am to 8pm</string>
+      <string name="corporate_card_support_email">infocorporate@dhani.com</string>
+      <string name="corporate_url">www.dhani.com/corporate</string>
+      <string name="to_know_more_about">To know more about</string>
+      <string name="click_here"><u>Click Here</u></string>
+      <string name="for_daily_transactions">For Daily Transactions</string>
+      <string name="daily_products_amp_medicines">Daily Products &amp; Medicines</string>
+      <string name="not_camera_app_found">No camera app found</string>
+      <string name="north_region">North Region:\u0020</string>
+      <string name="north_region_mobile">93505 17962</string>
+      <string name="west_region">West Region:\u0020</string>
+      <string name="west_region_mobile">93247 12473</string>
+      <string name="south_region">South Region:\u0020</string>
+      <string name="south_region_mobile">98490 20360</string>
+      <string name="east_region">East Region:\u0020</string>
+      <string name="east_region_mobile">90511 62842</string>
+
+
+      <!-- Choose Card Order -->
+      <string name="choose_card_order">Choose a Card to Order</string>
+      <string name="personalized_metal_card">Personalized Metal Card\n@ ₹%s Only</string>
+      <string name="standard_card">Standard Card @ ₹%s Only</string>
+      <string name="one_time_cost_lifetime_free">(One Time Cost, Lifetime Free)</string>
+      <string name="view_offers_benefits"><u>View all Offers &amp; Benefits</u></string>
+      <string name="order_metal_card">Order Metal\nCard</string>
+      <string name="exclusive_offer_metal_card">Exclusive Offers Metal Card</string>
+      <string name="call_your_manager">Call your relationship manager</string>
+      <string name="do_not_need_wait">Do not need to wait in queue</string>
+      <string name="metal_card_confirmation">Your existing card will be deactivated and blocked once you activate your new card</string>
+      <string name="metal_initial">8175</string>
+      <string name="standard_initial">5085</string>
+      <string name="select_your_preferred_language">Select Your Preferred Language</string>
+      <string name="congrats_you_have_a_invite_from">Congrats! You have a invite from </string>
+      
+</resources>
