@@ -48,6 +48,7 @@ public class LoginTest extends BaseTest {
 		 Assert.assertEquals(actualUrl, expectedUrl, "Login failed: URL mismatch");
 		 wait.until(ExpectedConditions.titleIs("Project List - Authentication"));
 		 Assert.assertEquals(driver.getTitle(), "Project List - Authentication","Login failed: Incorrect page title");
+		 System.out.println("Login successfully");
 
 	}
 	
